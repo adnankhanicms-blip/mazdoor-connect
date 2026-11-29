@@ -1,0 +1,10 @@
+{
+  "name": "Mazdoor Connect",
+  "description": "Find Local Workers. Get Daily Jobs. Work Made Easy. A local daily labour hiring platform for Pakistan connecting homeowners, contractors, and builders with skilled and unskilled workers.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
